@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fee | Campus ERP</title>
+  <link rel="stylesheet" href="css/dashboard.css" />
+</head>
+
+<body>
+    <header class="topbar">
+        <button class="icon-btn menu" aria-label="Open menu"></button>
+
+        <div class="brand">
+            <img src="assets/logo.png" alt="Portal Logo">
+        </div>
+
+        <nav class="actions">
+            <button class="icon-btn circ back" title="Back" onclick="history.back()"></button>
+            <button class="icon-btn circ stats" title="Analytics"></button>
+            <a class="icon-btn circ home" title="Home" href="dashboard.html"></a>
+
+            <div class="user">
+                <span class="name">AYUSH NEGI</span>
+                <img class="avatar" src="assets/profile-photo.png" alt="Profile photo">
+                <button class="icon-btn caret" aria-label="Account menu"></button>
+                <div class="dropdown" data-open="false">
+                    <a href="#">Profile</a>
+                    <a href="#">Settings</a>
+                    <a href="index.html">Logout</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+  <!-- RUNNING NOTICE -->
+  <div class="run-notice" role="marquee" aria-label="Notice">
+    <span>&#9888; New ERP is being generated, so only the Exam section (Admit Card) will be visible for now.</span>
+  </div>
+
+  <main class="perm-loading" aria-busy="true">
+    <div class="spinner" role="status" aria-label="Loading"></div>
+    <div>Loading...</div>
+  </main>
+
+  <script src="js/dashboard.js"></script>
+</body>
+
+</html>
